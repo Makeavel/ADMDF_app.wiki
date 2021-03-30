@@ -1,4 +1,5 @@
-            **Tela de MENU**
+
+              TELA DE MENU
 
 Aqui estão disponíveis os buttons que apontam para a tela de visualização dos seguinte pontos:
 
